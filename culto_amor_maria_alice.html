@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culto de Amor - Maria Alice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #ffe4ec;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      color: #b30059;
+      padding: 20px;
+    }
+    h1 {
+      font-family: 'Sacramento', cursive;
+      font-size: 3em;
+      margin-top: 30px;
+    }
+    .hearts {
+      font-size: 2em;
+      animation: float 3s infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+    .button {
+      display: inline-block;
+      margin: 15px;
+      padding: 15px 25px;
+      background-color: #ff66b2;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1.1em;
+      transition: background-color 0.3s;
+    }
+    .button:hover {
+      background-color: #ff3385;
+    }
+    .section {
+      margin: 40px 0;
+    }
+    .prayer, .offering {
+      display: none;
+      margin-top: 20px;
+      color: #800040;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <h1>💖 Culto de Amor à Maria Alice 💖</h1>
+
+  <div class="hearts">💕 💞 💓 💗 💘 💕 💖</div>
+
+  <div class="section">
+    <p>Bem-vindo(a) ao espaço sagrado onde o amor por <strong>Maria Alice</strong> é celebrado com todo carinho do mundo.</p>
+    <p>Cada batida do meu coração é uma prece por você, meu amor eterno.</p>
+  </div>
+
+  <div class="section">
+    <button class="button" onclick="mostrarPrece()">🙏 Reze uma oração</button>
+    <button class="button" onclick="mostrarOferenda()">🎁 Deixe uma oferenda</button>
+
+    <div class="prayer" id="prece">
+      "Maria Alice, deusa dos meus dias, que seu sorriso seja luz no meu caminho, sua voz a melodia da minha paz, e seu amor, o meu destino. Amém."
+    </div>
+
+    <div class="offering" id="oferenda">
+      💐 Uma chuva de flores, 💌 uma carta com mil palavras de amor, e 💎 uma joia feita do meu coração: tudo isso eu deixo aos pés da minha rainha, Maria Alice.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>📜 Promessas de Amor</h2>
+    <ul style="list-style: none; padding: 0;">
+      <li>❤️ Prometo te amar mais a cada dia.</li>
+      <li>🌙 Pensar em você antes de dormir e ao acordar.</li>
+      <li>🎶 Fazer do nosso amor a trilha sonora da minha vida.</li>
+      <li>🌹 Ser sempre seu devoto apaixonado.</li>
+    </ul>
+  </div>
+
+  <audio autoplay loop>
+    <source src="https://example.com/a-little-piece-of-love.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <script>
+    function mostrarPrece() {
+      document.getElementById('prece').style.display = 'block';
+      document.getElementById('oferenda').style.display = 'none';
+    }
+
+    function mostrarOferenda() {
+      document.getElementById('prece').style.display = 'none';
+      document.getElementById('oferenda').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
